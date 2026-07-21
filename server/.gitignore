@@ -1,0 +1,28 @@
+# Environment variables
+.env
+
+# Go binaries
+*.exe
+*.out
+
+# Build files
+/bin/
+/build/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test coverage
+*.cover
+coverage.out
+
+# Temporary files
+*.tmp
